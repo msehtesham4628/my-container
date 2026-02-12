@@ -17,3 +17,4 @@ The Host application built with React and Rsbuild. It handles user login and dyn
     npm run dev
     ```
     Runs on port `3000`.
+
